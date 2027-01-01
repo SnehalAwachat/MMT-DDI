@@ -1,0 +1,251 @@
+drug1_id,drug2_id,drug1_name,drug2_name,drug1_smiles,drug2_smiles,drug1_description,drug2_description,enzymes,targets,transporters,pathways,label
+SYN0001,SYN0002,DrugA1,DrugB2,CCN,CCO,Synthetic pharmacological description for compound 1.,Synthetic pharmacological description for compound 2.,CYP1A2,ACE,ABCB1,hsa00230,No Interaction
+SYN0002,SYN0008,DrugA2,DrugB8,CCN,CCN,Synthetic pharmacological description for compound 2.,Synthetic pharmacological description for compound 8.,,PTGS2,SLC22A1,hsa00982,Mechanism
+SYN0003,SYN0015,DrugA3,DrugB15,CCN,C1=CC=CC=C1,Synthetic pharmacological description for compound 3.,Synthetic pharmacological description for compound 15.,CYP2D6,,SLC22A1,hsa00230,Effect
+SYN0004,SYN0022,DrugA4,DrugB22,CCN(CC)CC,C1=CC=CC=C1,Synthetic pharmacological description for compound 4.,Synthetic pharmacological description for compound 22.,CYP2C9,,SLCO1B1,hsa00982,Advice
+SYN0005,SYN0029,DrugA5,DrugB29,CC(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 5.,Synthetic pharmacological description for compound 29.,CYP1A2,EGFR,ABCB1,hsa00230,Interaction/Others
+SYN0006,SYN0036,DrugA6,DrugB36,CC(C)N,CCN,Synthetic pharmacological description for compound 6.,Synthetic pharmacological description for compound 36.,CYP3A4,PTGS2,SLC22A1,hsa00010,No Interaction
+SYN0007,SYN0043,DrugA7,DrugB43,CC(C)N,C(C(CO)O)O,Synthetic pharmacological description for compound 7.,Synthetic pharmacological description for compound 43.,CYP3A4,PTGS2,SLC22A1,,Mechanism
+SYN0008,SYN0050,DrugA8,DrugB50,CCN,C(C(CO)O)O,Synthetic pharmacological description for compound 8.,Synthetic pharmacological description for compound 50.,,EGFR,ABCB1,hsa00982,Effect
+SYN0009,SYN0057,DrugA9,DrugB57,CCO,C1=CC=CC=C1,Synthetic pharmacological description for compound 9.,Synthetic pharmacological description for compound 57.,CYP1A2,HMGCR,ABCB1,hsa00982,Advice
+SYN0010,SYN0004,DrugA10,DrugB4,CCN(CC)CC,C(C(CO)O)O,Synthetic pharmacological description for compound 10.,Synthetic pharmacological description for compound 4.,CYP2C9,EGFR,ABCB1,hsa00010,Interaction/Others
+SYN0011,SYN0012,DrugA11,DrugB12,CC(C)N,C1=CC=CC=C1,Synthetic pharmacological description for compound 11.,Synthetic pharmacological description for compound 12.,CYP1A2,HMGCR,ABCB1,hsa00230,No Interaction
+SYN0012,SYN0018,DrugA12,DrugB18,CC(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 12.,Synthetic pharmacological description for compound 18.,CYP2C9,EGFR,ABCB1,hsa00010,Mechanism
+SYN0013,SYN0025,DrugA13,DrugB25,CCO,C1=CC=CC=C1,Synthetic pharmacological description for compound 13.,Synthetic pharmacological description for compound 25.,CYP3A4,EGFR,,hsa00010,Effect
+SYN0014,SYN0032,DrugA14,DrugB32,CCN,C1=CC=CC=C1,Synthetic pharmacological description for compound 14.,Synthetic pharmacological description for compound 32.,,EGFR,ABCB1,,Advice
+SYN0015,SYN0039,DrugA15,DrugB39,CCN(CC)CC,CS(=O)(=O)O,Synthetic pharmacological description for compound 15.,Synthetic pharmacological description for compound 39.,CYP2D6,EGFR,ABCB1,hsa00230,Interaction/Others
+SYN0016,SYN0046,DrugA16,DrugB46,C(C(CO)O)O,CCN(CC)CC,Synthetic pharmacological description for compound 16.,Synthetic pharmacological description for compound 46.,,PTGS2,SLCO1B1,hsa00230,No Interaction
+SYN0017,SYN0053,DrugA17,DrugB53,CC(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 17.,Synthetic pharmacological description for compound 53.,CYP3A4,HMGCR,SLC22A1,hsa00230,Mechanism
+SYN0018,SYN0060,DrugA18,DrugB60,CC(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 18.,Synthetic pharmacological description for compound 60.,,HMGCR,,,Effect
+SYN0019,SYN0007,DrugA19,DrugB7,CS(=O)(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 19.,Synthetic pharmacological description for compound 7.,,HMGCR,SLC22A1,hsa00010,Advice
+SYN0020,SYN0014,DrugA20,DrugB14,CC(C)N,CCN,Synthetic pharmacological description for compound 20.,Synthetic pharmacological description for compound 14.,CYP1A2,PTGS2,ABCB1,,Interaction/Others
+SYN0021,SYN0022,DrugA21,DrugB22,CCO,C(C(CO)O)O,Synthetic pharmacological description for compound 21.,Synthetic pharmacological description for compound 22.,,ACE,SLC22A1,hsa00010,No Interaction
+SYN0022,SYN0028,DrugA22,DrugB28,C1=CC=CC=C1,CC(=O)O,Synthetic pharmacological description for compound 22.,Synthetic pharmacological description for compound 28.,CYP1A2,ACE,SLC22A1,hsa00010,Mechanism
+SYN0023,SYN0035,DrugA23,DrugB35,CS(=O)(=O)O,CCO,Synthetic pharmacological description for compound 23.,Synthetic pharmacological description for compound 35.,CYP3A4,EGFR,SLCO1B1,hsa00230,Effect
+SYN0024,SYN0042,DrugA24,DrugB42,CCO,C1=CC=CC=C1,Synthetic pharmacological description for compound 24.,Synthetic pharmacological description for compound 42.,,HMGCR,SLC22A1,,Advice
+SYN0025,SYN0049,DrugA25,DrugB49,CCN,CC(=O)O,Synthetic pharmacological description for compound 25.,Synthetic pharmacological description for compound 49.,CYP2D6,PTGS2,ABCB1,hsa00010,Interaction/Others
+SYN0026,SYN0056,DrugA26,DrugB56,CCN(CC)CC,C1=CC=CC=C1,Synthetic pharmacological description for compound 26.,Synthetic pharmacological description for compound 56.,,ACE,SLCO1B1,,No Interaction
+SYN0027,SYN0003,DrugA27,DrugB3,CC(C)N,CS(=O)(=O)O,Synthetic pharmacological description for compound 27.,Synthetic pharmacological description for compound 3.,,PTGS2,SLC22A1,hsa00230,Mechanism
+SYN0028,SYN0010,DrugA28,DrugB10,C1=CC=CC=C1,CCN,Synthetic pharmacological description for compound 28.,Synthetic pharmacological description for compound 10.,CYP1A2,HMGCR,ABCB1,hsa00230,Effect
+SYN0029,SYN0017,DrugA29,DrugB17,CCO,CCN,Synthetic pharmacological description for compound 29.,Synthetic pharmacological description for compound 17.,CYP3A4,ACE,SLC22A1,hsa00982,Advice
+SYN0030,SYN0024,DrugA30,DrugB24,CC(C)N,CCN,Synthetic pharmacological description for compound 30.,Synthetic pharmacological description for compound 24.,,ACE,SLCO1B1,,Interaction/Others
+SYN0031,SYN0032,DrugA31,DrugB32,C1=CC=CC=C1,CC(=O)O,Synthetic pharmacological description for compound 31.,Synthetic pharmacological description for compound 32.,,,,hsa00230,No Interaction
+SYN0032,SYN0038,DrugA32,DrugB38,CS(=O)(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 32.,Synthetic pharmacological description for compound 38.,CYP2D6,HMGCR,SLC22A1,,Mechanism
+SYN0033,SYN0045,DrugA33,DrugB45,CC(C)N,CCN(CC)CC,Synthetic pharmacological description for compound 33.,Synthetic pharmacological description for compound 45.,CYP2C9,PTGS2,SLC22A1,hsa00982,Effect
+SYN0034,SYN0052,DrugA34,DrugB52,CCO,CCN(CC)CC,Synthetic pharmacological description for compound 34.,Synthetic pharmacological description for compound 52.,CYP1A2,HMGCR,ABCB1,hsa00230,Advice
+SYN0035,SYN0059,DrugA35,DrugB59,C1=CC=CC=C1,CS(=O)(=O)O,Synthetic pharmacological description for compound 35.,Synthetic pharmacological description for compound 59.,CYP2D6,PTGS2,ABCB1,hsa00010,Interaction/Others
+SYN0036,SYN0006,DrugA36,DrugB6,CS(=O)(=O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 36.,Synthetic pharmacological description for compound 6.,CYP3A4,PTGS2,SLC22A1,hsa00982,No Interaction
+SYN0037,SYN0013,DrugA37,DrugB13,CCO,CCN,Synthetic pharmacological description for compound 37.,Synthetic pharmacological description for compound 13.,CYP2D6,ACE,,,Mechanism
+SYN0038,SYN0020,DrugA38,DrugB20,CS(=O)(=O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 38.,Synthetic pharmacological description for compound 20.,CYP2C9,HMGCR,ABCB1,,Effect
+SYN0039,SYN0027,DrugA39,DrugB27,CCO,CCN(CC)CC,Synthetic pharmacological description for compound 39.,Synthetic pharmacological description for compound 27.,CYP1A2,PTGS2,SLCO1B1,,Advice
+SYN0040,SYN0034,DrugA40,DrugB34,CS(=O)(=O)O,CC(=O)O,Synthetic pharmacological description for compound 40.,Synthetic pharmacological description for compound 34.,CYP2D6,EGFR,ABCB1,hsa00982,Interaction/Others
+SYN0041,SYN0042,DrugA41,DrugB42,CCO,CC(C)N,Synthetic pharmacological description for compound 41.,Synthetic pharmacological description for compound 42.,CYP3A4,HMGCR,,hsa00230,No Interaction
+SYN0042,SYN0048,DrugA42,DrugB48,CCO,CCN,Synthetic pharmacological description for compound 42.,Synthetic pharmacological description for compound 48.,CYP2D6,HMGCR,SLC22A1,hsa00230,Mechanism
+SYN0043,SYN0055,DrugA43,DrugB55,CCN(CC)CC,CCN,Synthetic pharmacological description for compound 43.,Synthetic pharmacological description for compound 55.,,ACE,SLC22A1,hsa00982,Effect
+SYN0044,SYN0002,DrugA44,DrugB2,CCN(CC)CC,CC(C)N,Synthetic pharmacological description for compound 44.,Synthetic pharmacological description for compound 2.,CYP1A2,ACE,SLCO1B1,hsa00230,Advice
+SYN0045,SYN0009,DrugA45,DrugB9,C(C(CO)O)O,CCN(CC)CC,Synthetic pharmacological description for compound 45.,Synthetic pharmacological description for compound 9.,CYP2D6,EGFR,,hsa00010,Interaction/Others
+SYN0046,SYN0016,DrugA46,DrugB16,CCN,CCO,Synthetic pharmacological description for compound 46.,Synthetic pharmacological description for compound 16.,CYP2C9,,SLC22A1,hsa00982,No Interaction
+SYN0047,SYN0023,DrugA47,DrugB23,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 47.,Synthetic pharmacological description for compound 23.,CYP2D6,EGFR,SLC22A1,hsa00230,Mechanism
+SYN0048,SYN0030,DrugA48,DrugB30,CC(C)N,C(C(CO)O)O,Synthetic pharmacological description for compound 48.,Synthetic pharmacological description for compound 30.,CYP2D6,PTGS2,SLCO1B1,hsa00982,Effect
+SYN0049,SYN0037,DrugA49,DrugB37,C(C(CO)O)O,CCN,Synthetic pharmacological description for compound 49.,Synthetic pharmacological description for compound 37.,CYP2D6,EGFR,SLC22A1,hsa00982,Advice
+SYN0050,SYN0044,DrugA50,DrugB44,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 50.,Synthetic pharmacological description for compound 44.,CYP1A2,,ABCB1,hsa00010,Interaction/Others
+SYN0051,SYN0052,DrugA51,DrugB52,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 51.,Synthetic pharmacological description for compound 52.,,PTGS2,SLCO1B1,hsa00982,No Interaction
+SYN0052,SYN0058,DrugA52,DrugB58,CCN,CCN(CC)CC,Synthetic pharmacological description for compound 52.,Synthetic pharmacological description for compound 58.,CYP1A2,HMGCR,SLC22A1,hsa00010,Mechanism
+SYN0053,SYN0005,DrugA53,DrugB5,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 53.,Synthetic pharmacological description for compound 5.,CYP2D6,PTGS2,,hsa00982,Effect
+SYN0054,SYN0012,DrugA54,DrugB12,CCN,CCN,Synthetic pharmacological description for compound 54.,Synthetic pharmacological description for compound 12.,CYP2D6,,SLC22A1,hsa00010,Advice
+SYN0055,SYN0019,DrugA55,DrugB19,CC(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 55.,Synthetic pharmacological description for compound 19.,CYP2D6,HMGCR,SLCO1B1,hsa00010,Interaction/Others
+SYN0056,SYN0026,DrugA56,DrugB26,CCO,CC(C)N,Synthetic pharmacological description for compound 56.,Synthetic pharmacological description for compound 26.,CYP2D6,ACE,SLC22A1,hsa00010,No Interaction
+SYN0057,SYN0033,DrugA57,DrugB33,CCN(CC)CC,CC(=O)O,Synthetic pharmacological description for compound 57.,Synthetic pharmacological description for compound 33.,CYP2D6,ACE,ABCB1,,Mechanism
+SYN0058,SYN0040,DrugA58,DrugB40,CCO,CC(=O)O,Synthetic pharmacological description for compound 58.,Synthetic pharmacological description for compound 40.,CYP1A2,PTGS2,ABCB1,hsa00010,Effect
+SYN0059,SYN0047,DrugA59,DrugB47,CC(=O)O,CCN,Synthetic pharmacological description for compound 59.,Synthetic pharmacological description for compound 47.,CYP2C9,HMGCR,,hsa00230,Advice
+SYN0060,SYN0054,DrugA60,DrugB54,C1=CC=CC=C1,CS(=O)(=O)O,Synthetic pharmacological description for compound 60.,Synthetic pharmacological description for compound 54.,CYP1A2,EGFR,ABCB1,hsa00230,Interaction/Others
+SYN0001,SYN0002,DrugA1,DrugB2,CCO,C1=CC=CC=C1,Synthetic pharmacological description for compound 1.,Synthetic pharmacological description for compound 2.,CYP2C9,EGFR,SLCO1B1,hsa00982,No Interaction
+SYN0002,SYN0008,DrugA2,DrugB8,C(C(CO)O)O,CC(C)N,Synthetic pharmacological description for compound 2.,Synthetic pharmacological description for compound 8.,,PTGS2,SLCO1B1,hsa00982,Mechanism
+SYN0003,SYN0015,DrugA3,DrugB15,CCN,C(C(CO)O)O,Synthetic pharmacological description for compound 3.,Synthetic pharmacological description for compound 15.,CYP2D6,,SLCO1B1,hsa00982,Effect
+SYN0004,SYN0022,DrugA4,DrugB22,CCN,CCN(CC)CC,Synthetic pharmacological description for compound 4.,Synthetic pharmacological description for compound 22.,CYP1A2,EGFR,,hsa00982,Advice
+SYN0005,SYN0029,DrugA5,DrugB29,CCN(CC)CC,C1=CC=CC=C1,Synthetic pharmacological description for compound 5.,Synthetic pharmacological description for compound 29.,CYP1A2,HMGCR,,hsa00982,Interaction/Others
+SYN0006,SYN0036,DrugA6,DrugB36,C1=CC=CC=C1,CC(C)N,Synthetic pharmacological description for compound 6.,Synthetic pharmacological description for compound 36.,CYP2C9,HMGCR,SLCO1B1,hsa00010,No Interaction
+SYN0007,SYN0043,DrugA7,DrugB43,CCN,C(C(CO)O)O,Synthetic pharmacological description for compound 7.,Synthetic pharmacological description for compound 43.,,EGFR,,hsa00010,Mechanism
+SYN0008,SYN0050,DrugA8,DrugB50,CCN(CC)CC,C(C(CO)O)O,Synthetic pharmacological description for compound 8.,Synthetic pharmacological description for compound 50.,,ACE,ABCB1,,Effect
+SYN0009,SYN0057,DrugA9,DrugB57,CCN(CC)CC,CC(=O)O,Synthetic pharmacological description for compound 9.,Synthetic pharmacological description for compound 57.,,,SLCO1B1,,Advice
+SYN0010,SYN0004,DrugA10,DrugB4,CCO,C(C(CO)O)O,Synthetic pharmacological description for compound 10.,Synthetic pharmacological description for compound 4.,CYP1A2,ACE,,hsa00010,Interaction/Others
+SYN0011,SYN0012,DrugA11,DrugB12,CS(=O)(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 11.,Synthetic pharmacological description for compound 12.,CYP2C9,ACE,,hsa00230,No Interaction
+SYN0012,SYN0018,DrugA12,DrugB18,CCN,C(C(CO)O)O,Synthetic pharmacological description for compound 12.,Synthetic pharmacological description for compound 18.,,,SLCO1B1,hsa00982,Mechanism
+SYN0013,SYN0025,DrugA13,DrugB25,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 13.,Synthetic pharmacological description for compound 25.,CYP2D6,ACE,ABCB1,hsa00982,Effect
+SYN0014,SYN0032,DrugA14,DrugB32,CCO,C1=CC=CC=C1,Synthetic pharmacological description for compound 14.,Synthetic pharmacological description for compound 32.,CYP2C9,,SLC22A1,,Advice
+SYN0015,SYN0039,DrugA15,DrugB39,CCN(CC)CC,C1=CC=CC=C1,Synthetic pharmacological description for compound 15.,Synthetic pharmacological description for compound 39.,CYP2C9,PTGS2,,hsa00230,Interaction/Others
+SYN0016,SYN0046,DrugA16,DrugB46,CC(=O)O,CCO,Synthetic pharmacological description for compound 16.,Synthetic pharmacological description for compound 46.,CYP3A4,PTGS2,ABCB1,hsa00230,No Interaction
+SYN0017,SYN0053,DrugA17,DrugB53,CS(=O)(=O)O,CCO,Synthetic pharmacological description for compound 17.,Synthetic pharmacological description for compound 53.,,ACE,SLC22A1,,Mechanism
+SYN0018,SYN0060,DrugA18,DrugB60,CC(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 18.,Synthetic pharmacological description for compound 60.,,,SLCO1B1,,Effect
+SYN0019,SYN0007,DrugA19,DrugB7,CCN(CC)CC,CS(=O)(=O)O,Synthetic pharmacological description for compound 19.,Synthetic pharmacological description for compound 7.,CYP2D6,PTGS2,,hsa00010,Advice
+SYN0020,SYN0014,DrugA20,DrugB14,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 20.,Synthetic pharmacological description for compound 14.,,PTGS2,ABCB1,hsa00010,Interaction/Others
+SYN0021,SYN0022,DrugA21,DrugB22,CS(=O)(=O)O,CCN,Synthetic pharmacological description for compound 21.,Synthetic pharmacological description for compound 22.,CYP1A2,ACE,SLCO1B1,hsa00010,No Interaction
+SYN0022,SYN0028,DrugA22,DrugB28,CC(C)N,CCN,Synthetic pharmacological description for compound 22.,Synthetic pharmacological description for compound 28.,CYP2D6,ACE,ABCB1,,Mechanism
+SYN0023,SYN0035,DrugA23,DrugB35,CC(=O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 23.,Synthetic pharmacological description for compound 35.,CYP3A4,PTGS2,,hsa00010,Effect
+SYN0024,SYN0042,DrugA24,DrugB42,CS(=O)(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 24.,Synthetic pharmacological description for compound 42.,CYP3A4,ACE,,,Advice
+SYN0025,SYN0049,DrugA25,DrugB49,CCO,CCN(CC)CC,Synthetic pharmacological description for compound 25.,Synthetic pharmacological description for compound 49.,CYP2C9,HMGCR,SLCO1B1,hsa00010,Interaction/Others
+SYN0026,SYN0056,DrugA26,DrugB56,CCN(CC)CC,CCN(CC)CC,Synthetic pharmacological description for compound 26.,Synthetic pharmacological description for compound 56.,,,ABCB1,,No Interaction
+SYN0027,SYN0003,DrugA27,DrugB3,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 27.,Synthetic pharmacological description for compound 3.,CYP2C9,PTGS2,SLC22A1,,Mechanism
+SYN0028,SYN0010,DrugA28,DrugB10,CC(C)N,CCN(CC)CC,Synthetic pharmacological description for compound 28.,Synthetic pharmacological description for compound 10.,CYP2D6,PTGS2,ABCB1,hsa00982,Effect
+SYN0029,SYN0017,DrugA29,DrugB17,CCN(CC)CC,CCO,Synthetic pharmacological description for compound 29.,Synthetic pharmacological description for compound 17.,CYP3A4,PTGS2,ABCB1,,Advice
+SYN0030,SYN0024,DrugA30,DrugB24,CC(=O)O,CCO,Synthetic pharmacological description for compound 30.,Synthetic pharmacological description for compound 24.,CYP1A2,PTGS2,SLCO1B1,hsa00230,Interaction/Others
+SYN0031,SYN0032,DrugA31,DrugB32,CS(=O)(=O)O,CC(C)N,Synthetic pharmacological description for compound 31.,Synthetic pharmacological description for compound 32.,CYP1A2,PTGS2,SLCO1B1,,No Interaction
+SYN0032,SYN0038,DrugA32,DrugB38,C(C(CO)O)O,CCN,Synthetic pharmacological description for compound 32.,Synthetic pharmacological description for compound 38.,CYP2C9,HMGCR,SLC22A1,hsa00010,Mechanism
+SYN0033,SYN0045,DrugA33,DrugB45,C1=CC=CC=C1,CCN,Synthetic pharmacological description for compound 33.,Synthetic pharmacological description for compound 45.,CYP3A4,HMGCR,ABCB1,hsa00230,Effect
+SYN0034,SYN0052,DrugA34,DrugB52,CCO,CC(=O)O,Synthetic pharmacological description for compound 34.,Synthetic pharmacological description for compound 52.,CYP2D6,ACE,,hsa00982,Advice
+SYN0035,SYN0059,DrugA35,DrugB59,C1=CC=CC=C1,CS(=O)(=O)O,Synthetic pharmacological description for compound 35.,Synthetic pharmacological description for compound 59.,CYP1A2,EGFR,ABCB1,hsa00982,Interaction/Others
+SYN0036,SYN0006,DrugA36,DrugB6,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 36.,Synthetic pharmacological description for compound 6.,CYP3A4,,SLC22A1,hsa00010,No Interaction
+SYN0037,SYN0013,DrugA37,DrugB13,CCN(CC)CC,CCN(CC)CC,Synthetic pharmacological description for compound 37.,Synthetic pharmacological description for compound 13.,CYP2D6,HMGCR,ABCB1,hsa00982,Mechanism
+SYN0038,SYN0020,DrugA38,DrugB20,C(C(CO)O)O,CCN,Synthetic pharmacological description for compound 38.,Synthetic pharmacological description for compound 20.,,HMGCR,SLCO1B1,,Effect
+SYN0039,SYN0027,DrugA39,DrugB27,CC(C)N,CCN,Synthetic pharmacological description for compound 39.,Synthetic pharmacological description for compound 27.,,EGFR,SLC22A1,,Advice
+SYN0040,SYN0034,DrugA40,DrugB34,CS(=O)(=O)O,CCN,Synthetic pharmacological description for compound 40.,Synthetic pharmacological description for compound 34.,CYP2C9,EGFR,,hsa00230,Interaction/Others
+SYN0041,SYN0042,DrugA41,DrugB42,CCN(CC)CC,CC(=O)O,Synthetic pharmacological description for compound 41.,Synthetic pharmacological description for compound 42.,,EGFR,,,No Interaction
+SYN0042,SYN0048,DrugA42,DrugB48,CCN(CC)CC,C(C(CO)O)O,Synthetic pharmacological description for compound 42.,Synthetic pharmacological description for compound 48.,CYP1A2,ACE,SLC22A1,hsa00010,Mechanism
+SYN0043,SYN0055,DrugA43,DrugB55,CS(=O)(=O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 43.,Synthetic pharmacological description for compound 55.,CYP2C9,,,hsa00010,Effect
+SYN0044,SYN0002,DrugA44,DrugB2,CCO,CS(=O)(=O)O,Synthetic pharmacological description for compound 44.,Synthetic pharmacological description for compound 2.,CYP1A2,ACE,,hsa00230,Advice
+SYN0045,SYN0009,DrugA45,DrugB9,CC(C)N,C(C(CO)O)O,Synthetic pharmacological description for compound 45.,Synthetic pharmacological description for compound 9.,CYP1A2,EGFR,SLCO1B1,hsa00982,Interaction/Others
+SYN0046,SYN0016,DrugA46,DrugB16,C1=CC=CC=C1,CCN,Synthetic pharmacological description for compound 46.,Synthetic pharmacological description for compound 16.,CYP2D6,PTGS2,,hsa00230,No Interaction
+SYN0047,SYN0023,DrugA47,DrugB23,CS(=O)(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 47.,Synthetic pharmacological description for compound 23.,CYP2C9,HMGCR,SLC22A1,hsa00010,Mechanism
+SYN0048,SYN0030,DrugA48,DrugB30,C1=CC=CC=C1,CCN(CC)CC,Synthetic pharmacological description for compound 48.,Synthetic pharmacological description for compound 30.,CYP2D6,EGFR,SLCO1B1,,Effect
+SYN0049,SYN0037,DrugA49,DrugB37,CC(C)N,CCN(CC)CC,Synthetic pharmacological description for compound 49.,Synthetic pharmacological description for compound 37.,,EGFR,SLCO1B1,,Advice
+SYN0050,SYN0044,DrugA50,DrugB44,C(C(CO)O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 50.,Synthetic pharmacological description for compound 44.,CYP1A2,ACE,SLC22A1,hsa00230,Interaction/Others
+SYN0051,SYN0052,DrugA51,DrugB52,CC(C)N,CCN,Synthetic pharmacological description for compound 51.,Synthetic pharmacological description for compound 52.,,ACE,ABCB1,hsa00230,No Interaction
+SYN0052,SYN0058,DrugA52,DrugB58,CS(=O)(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 52.,Synthetic pharmacological description for compound 58.,,,SLCO1B1,hsa00982,Mechanism
+SYN0053,SYN0005,DrugA53,DrugB5,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 53.,Synthetic pharmacological description for compound 5.,CYP2D6,EGFR,ABCB1,hsa00010,Effect
+SYN0054,SYN0012,DrugA54,DrugB12,CCO,CC(=O)O,Synthetic pharmacological description for compound 54.,Synthetic pharmacological description for compound 12.,CYP1A2,HMGCR,SLC22A1,hsa00010,Advice
+SYN0055,SYN0019,DrugA55,DrugB19,CC(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 55.,Synthetic pharmacological description for compound 19.,CYP3A4,HMGCR,SLCO1B1,,Interaction/Others
+SYN0056,SYN0026,DrugA56,DrugB26,CS(=O)(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 56.,Synthetic pharmacological description for compound 26.,CYP1A2,ACE,SLC22A1,hsa00010,No Interaction
+SYN0057,SYN0033,DrugA57,DrugB33,CS(=O)(=O)O,CCN,Synthetic pharmacological description for compound 57.,Synthetic pharmacological description for compound 33.,CYP3A4,PTGS2,,hsa00982,Mechanism
+SYN0058,SYN0040,DrugA58,DrugB40,CCO,CC(=O)O,Synthetic pharmacological description for compound 58.,Synthetic pharmacological description for compound 40.,CYP2D6,,SLCO1B1,hsa00982,Effect
+SYN0059,SYN0047,DrugA59,DrugB47,C1=CC=CC=C1,CCN,Synthetic pharmacological description for compound 59.,Synthetic pharmacological description for compound 47.,,PTGS2,ABCB1,,Advice
+SYN0060,SYN0054,DrugA60,DrugB54,CS(=O)(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 60.,Synthetic pharmacological description for compound 54.,CYP1A2,,,hsa00010,Interaction/Others
+SYN0001,SYN0002,DrugA1,DrugB2,CCO,CCN,Synthetic pharmacological description for compound 1.,Synthetic pharmacological description for compound 2.,CYP2D6,ACE,SLCO1B1,hsa00982,No Interaction
+SYN0002,SYN0008,DrugA2,DrugB8,CC(=O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 2.,Synthetic pharmacological description for compound 8.,CYP2D6,,SLC22A1,hsa00230,Mechanism
+SYN0003,SYN0015,DrugA3,DrugB15,CCO,CCN(CC)CC,Synthetic pharmacological description for compound 3.,Synthetic pharmacological description for compound 15.,CYP2C9,,,hsa00010,Effect
+SYN0004,SYN0022,DrugA4,DrugB22,CCO,C1=CC=CC=C1,Synthetic pharmacological description for compound 4.,Synthetic pharmacological description for compound 22.,CYP1A2,EGFR,,hsa00982,Advice
+SYN0005,SYN0029,DrugA5,DrugB29,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 5.,Synthetic pharmacological description for compound 29.,,ACE,,hsa00982,Interaction/Others
+SYN0006,SYN0036,DrugA6,DrugB36,C1=CC=CC=C1,CC(=O)O,Synthetic pharmacological description for compound 6.,Synthetic pharmacological description for compound 36.,CYP1A2,ACE,SLC22A1,hsa00982,No Interaction
+SYN0007,SYN0043,DrugA7,DrugB43,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 7.,Synthetic pharmacological description for compound 43.,,,SLCO1B1,,Mechanism
+SYN0008,SYN0050,DrugA8,DrugB50,CCN,CS(=O)(=O)O,Synthetic pharmacological description for compound 8.,Synthetic pharmacological description for compound 50.,CYP1A2,PTGS2,SLCO1B1,,Effect
+SYN0009,SYN0057,DrugA9,DrugB57,CS(=O)(=O)O,CCN,Synthetic pharmacological description for compound 9.,Synthetic pharmacological description for compound 57.,,HMGCR,,hsa00010,Advice
+SYN0010,SYN0004,DrugA10,DrugB4,C(C(CO)O)O,CCO,Synthetic pharmacological description for compound 10.,Synthetic pharmacological description for compound 4.,CYP3A4,ACE,SLC22A1,hsa00010,Interaction/Others
+SYN0011,SYN0012,DrugA11,DrugB12,CCO,CC(=O)O,Synthetic pharmacological description for compound 11.,Synthetic pharmacological description for compound 12.,CYP2C9,,,hsa00010,No Interaction
+SYN0012,SYN0018,DrugA12,DrugB18,CC(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 12.,Synthetic pharmacological description for compound 18.,CYP2C9,HMGCR,,hsa00010,Mechanism
+SYN0013,SYN0025,DrugA13,DrugB25,CCN(CC)CC,CC(C)N,Synthetic pharmacological description for compound 13.,Synthetic pharmacological description for compound 25.,CYP1A2,HMGCR,ABCB1,hsa00010,Effect
+SYN0014,SYN0032,DrugA14,DrugB32,CCN(CC)CC,CS(=O)(=O)O,Synthetic pharmacological description for compound 14.,Synthetic pharmacological description for compound 32.,CYP1A2,PTGS2,SLC22A1,,Advice
+SYN0015,SYN0039,DrugA15,DrugB39,CCN,CC(C)N,Synthetic pharmacological description for compound 15.,Synthetic pharmacological description for compound 39.,CYP1A2,EGFR,SLC22A1,,Interaction/Others
+SYN0016,SYN0046,DrugA16,DrugB46,CCO,CS(=O)(=O)O,Synthetic pharmacological description for compound 16.,Synthetic pharmacological description for compound 46.,CYP2C9,HMGCR,ABCB1,hsa00010,No Interaction
+SYN0017,SYN0053,DrugA17,DrugB53,CS(=O)(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 17.,Synthetic pharmacological description for compound 53.,CYP3A4,ACE,SLCO1B1,hsa00230,Mechanism
+SYN0018,SYN0060,DrugA18,DrugB60,C(C(CO)O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 18.,Synthetic pharmacological description for compound 60.,CYP2C9,HMGCR,SLC22A1,hsa00230,Effect
+SYN0019,SYN0007,DrugA19,DrugB7,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 19.,Synthetic pharmacological description for compound 7.,,HMGCR,,hsa00982,Advice
+SYN0020,SYN0014,DrugA20,DrugB14,C1=CC=CC=C1,CCN,Synthetic pharmacological description for compound 20.,Synthetic pharmacological description for compound 14.,CYP2C9,HMGCR,ABCB1,,Interaction/Others
+SYN0021,SYN0022,DrugA21,DrugB22,C(C(CO)O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 21.,Synthetic pharmacological description for compound 22.,CYP2C9,PTGS2,,hsa00230,No Interaction
+SYN0022,SYN0028,DrugA22,DrugB28,CS(=O)(=O)O,CC(=O)O,Synthetic pharmacological description for compound 22.,Synthetic pharmacological description for compound 28.,CYP2C9,ACE,ABCB1,hsa00982,Mechanism
+SYN0023,SYN0035,DrugA23,DrugB35,C(C(CO)O)O,CCN(CC)CC,Synthetic pharmacological description for compound 23.,Synthetic pharmacological description for compound 35.,CYP1A2,,SLCO1B1,hsa00982,Effect
+SYN0024,SYN0042,DrugA24,DrugB42,C(C(CO)O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 24.,Synthetic pharmacological description for compound 42.,,,,hsa00230,Advice
+SYN0025,SYN0049,DrugA25,DrugB49,CS(=O)(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 25.,Synthetic pharmacological description for compound 49.,CYP1A2,EGFR,,,Interaction/Others
+SYN0026,SYN0056,DrugA26,DrugB56,CC(C)N,C1=CC=CC=C1,Synthetic pharmacological description for compound 26.,Synthetic pharmacological description for compound 56.,CYP2D6,,,hsa00230,No Interaction
+SYN0027,SYN0003,DrugA27,DrugB3,CCN(CC)CC,CCO,Synthetic pharmacological description for compound 27.,Synthetic pharmacological description for compound 3.,CYP1A2,PTGS2,,,Mechanism
+SYN0028,SYN0010,DrugA28,DrugB10,CC(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 28.,Synthetic pharmacological description for compound 10.,CYP3A4,ACE,SLCO1B1,hsa00982,Effect
+SYN0029,SYN0017,DrugA29,DrugB17,CS(=O)(=O)O,CCN,Synthetic pharmacological description for compound 29.,Synthetic pharmacological description for compound 17.,,PTGS2,SLC22A1,hsa00230,Advice
+SYN0030,SYN0024,DrugA30,DrugB24,CCN(CC)CC,CC(=O)O,Synthetic pharmacological description for compound 30.,Synthetic pharmacological description for compound 24.,CYP3A4,PTGS2,SLCO1B1,hsa00010,Interaction/Others
+SYN0031,SYN0032,DrugA31,DrugB32,CCN(CC)CC,CCN,Synthetic pharmacological description for compound 31.,Synthetic pharmacological description for compound 32.,CYP1A2,,,hsa00010,No Interaction
+SYN0032,SYN0038,DrugA32,DrugB38,CS(=O)(=O)O,CCO,Synthetic pharmacological description for compound 32.,Synthetic pharmacological description for compound 38.,,HMGCR,ABCB1,hsa00010,Mechanism
+SYN0033,SYN0045,DrugA33,DrugB45,C1=CC=CC=C1,CCN,Synthetic pharmacological description for compound 33.,Synthetic pharmacological description for compound 45.,CYP2C9,HMGCR,SLC22A1,,Effect
+SYN0034,SYN0052,DrugA34,DrugB52,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 34.,Synthetic pharmacological description for compound 52.,CYP3A4,HMGCR,SLCO1B1,hsa00982,Advice
+SYN0035,SYN0059,DrugA35,DrugB59,C(C(CO)O)O,CC(C)N,Synthetic pharmacological description for compound 35.,Synthetic pharmacological description for compound 59.,CYP1A2,PTGS2,ABCB1,hsa00230,Interaction/Others
+SYN0036,SYN0006,DrugA36,DrugB6,CCN(CC)CC,CC(=O)O,Synthetic pharmacological description for compound 36.,Synthetic pharmacological description for compound 6.,CYP2D6,ACE,SLC22A1,,No Interaction
+SYN0037,SYN0013,DrugA37,DrugB13,C1=CC=CC=C1,CS(=O)(=O)O,Synthetic pharmacological description for compound 37.,Synthetic pharmacological description for compound 13.,,ACE,ABCB1,,Mechanism
+SYN0038,SYN0020,DrugA38,DrugB20,C(C(CO)O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 38.,Synthetic pharmacological description for compound 20.,CYP1A2,HMGCR,,hsa00010,Effect
+SYN0039,SYN0027,DrugA39,DrugB27,CC(=O)O,CCN,Synthetic pharmacological description for compound 39.,Synthetic pharmacological description for compound 27.,CYP2C9,EGFR,SLCO1B1,,Advice
+SYN0040,SYN0034,DrugA40,DrugB34,C(C(CO)O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 40.,Synthetic pharmacological description for compound 34.,CYP1A2,ACE,,,Interaction/Others
+SYN0041,SYN0042,DrugA41,DrugB42,CCN,C1=CC=CC=C1,Synthetic pharmacological description for compound 41.,Synthetic pharmacological description for compound 42.,CYP2C9,,SLCO1B1,hsa00010,No Interaction
+SYN0042,SYN0048,DrugA42,DrugB48,C(C(CO)O)O,CCO,Synthetic pharmacological description for compound 42.,Synthetic pharmacological description for compound 48.,CYP2C9,EGFR,SLC22A1,hsa00982,Mechanism
+SYN0043,SYN0055,DrugA43,DrugB55,CS(=O)(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 43.,Synthetic pharmacological description for compound 55.,CYP2D6,,SLCO1B1,hsa00230,Effect
+SYN0044,SYN0002,DrugA44,DrugB2,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 44.,Synthetic pharmacological description for compound 2.,CYP2D6,HMGCR,SLC22A1,hsa00010,Advice
+SYN0045,SYN0009,DrugA45,DrugB9,CS(=O)(=O)O,CCO,Synthetic pharmacological description for compound 45.,Synthetic pharmacological description for compound 9.,,EGFR,ABCB1,hsa00982,Interaction/Others
+SYN0046,SYN0016,DrugA46,DrugB16,C(C(CO)O)O,CC(C)N,Synthetic pharmacological description for compound 46.,Synthetic pharmacological description for compound 16.,CYP2C9,ACE,ABCB1,hsa00230,No Interaction
+SYN0047,SYN0023,DrugA47,DrugB23,CC(C)N,C(C(CO)O)O,Synthetic pharmacological description for compound 47.,Synthetic pharmacological description for compound 23.,CYP2D6,EGFR,,hsa00010,Mechanism
+SYN0048,SYN0030,DrugA48,DrugB30,CC(C)N,CCN,Synthetic pharmacological description for compound 48.,Synthetic pharmacological description for compound 30.,CYP2C9,HMGCR,ABCB1,hsa00230,Effect
+SYN0049,SYN0037,DrugA49,DrugB37,CCN(CC)CC,CC(C)N,Synthetic pharmacological description for compound 49.,Synthetic pharmacological description for compound 37.,CYP3A4,PTGS2,SLC22A1,hsa00010,Advice
+SYN0050,SYN0044,DrugA50,DrugB44,CCN,CS(=O)(=O)O,Synthetic pharmacological description for compound 50.,Synthetic pharmacological description for compound 44.,CYP1A2,EGFR,,hsa00010,Interaction/Others
+SYN0051,SYN0052,DrugA51,DrugB52,CCN,C1=CC=CC=C1,Synthetic pharmacological description for compound 51.,Synthetic pharmacological description for compound 52.,CYP2C9,HMGCR,SLCO1B1,hsa00230,No Interaction
+SYN0052,SYN0058,DrugA52,DrugB58,CCN,CS(=O)(=O)O,Synthetic pharmacological description for compound 52.,Synthetic pharmacological description for compound 58.,CYP1A2,PTGS2,SLC22A1,hsa00230,Mechanism
+SYN0053,SYN0005,DrugA53,DrugB5,CCO,CCO,Synthetic pharmacological description for compound 53.,Synthetic pharmacological description for compound 5.,CYP1A2,PTGS2,SLC22A1,hsa00982,Effect
+SYN0054,SYN0012,DrugA54,DrugB12,C1=CC=CC=C1,CC(=O)O,Synthetic pharmacological description for compound 54.,Synthetic pharmacological description for compound 12.,CYP2C9,PTGS2,SLCO1B1,,Advice
+SYN0055,SYN0019,DrugA55,DrugB19,CC(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 55.,Synthetic pharmacological description for compound 19.,CYP3A4,PTGS2,,hsa00010,Interaction/Others
+SYN0056,SYN0026,DrugA56,DrugB26,CCO,CC(C)N,Synthetic pharmacological description for compound 56.,Synthetic pharmacological description for compound 26.,CYP2D6,PTGS2,,hsa00230,No Interaction
+SYN0057,SYN0033,DrugA57,DrugB33,CC(C)N,CCN,Synthetic pharmacological description for compound 57.,Synthetic pharmacological description for compound 33.,CYP1A2,,SLCO1B1,hsa00982,Mechanism
+SYN0058,SYN0040,DrugA58,DrugB40,CCN(CC)CC,C(C(CO)O)O,Synthetic pharmacological description for compound 58.,Synthetic pharmacological description for compound 40.,CYP2D6,HMGCR,,hsa00982,Effect
+SYN0059,SYN0047,DrugA59,DrugB47,C1=CC=CC=C1,CCO,Synthetic pharmacological description for compound 59.,Synthetic pharmacological description for compound 47.,CYP3A4,EGFR,ABCB1,hsa00230,Advice
+SYN0060,SYN0054,DrugA60,DrugB54,C1=CC=CC=C1,CCN,Synthetic pharmacological description for compound 60.,Synthetic pharmacological description for compound 54.,,ACE,ABCB1,hsa00230,Interaction/Others
+SYN0001,SYN0002,DrugA1,DrugB2,CC(C)N,CC(=O)O,Synthetic pharmacological description for compound 1.,Synthetic pharmacological description for compound 2.,,HMGCR,SLCO1B1,hsa00230,No Interaction
+SYN0002,SYN0008,DrugA2,DrugB8,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 2.,Synthetic pharmacological description for compound 8.,CYP2D6,HMGCR,SLC22A1,hsa00230,Mechanism
+SYN0003,SYN0015,DrugA3,DrugB15,CCO,CC(C)N,Synthetic pharmacological description for compound 3.,Synthetic pharmacological description for compound 15.,CYP2D6,,SLCO1B1,hsa00982,Effect
+SYN0004,SYN0022,DrugA4,DrugB22,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 4.,Synthetic pharmacological description for compound 22.,CYP3A4,ACE,,hsa00982,Advice
+SYN0005,SYN0029,DrugA5,DrugB29,CCN,CS(=O)(=O)O,Synthetic pharmacological description for compound 5.,Synthetic pharmacological description for compound 29.,CYP2C9,EGFR,SLC22A1,,Interaction/Others
+SYN0006,SYN0036,DrugA6,DrugB36,C1=CC=CC=C1,CCO,Synthetic pharmacological description for compound 6.,Synthetic pharmacological description for compound 36.,,EGFR,,hsa00982,No Interaction
+SYN0007,SYN0043,DrugA7,DrugB43,CCO,CS(=O)(=O)O,Synthetic pharmacological description for compound 7.,Synthetic pharmacological description for compound 43.,CYP2C9,PTGS2,SLC22A1,,Mechanism
+SYN0008,SYN0050,DrugA8,DrugB50,CS(=O)(=O)O,CCN,Synthetic pharmacological description for compound 8.,Synthetic pharmacological description for compound 50.,CYP3A4,EGFR,ABCB1,hsa00982,Effect
+SYN0009,SYN0057,DrugA9,DrugB57,CC(=O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 9.,Synthetic pharmacological description for compound 57.,,,SLCO1B1,,Advice
+SYN0010,SYN0004,DrugA10,DrugB4,C(C(CO)O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 10.,Synthetic pharmacological description for compound 4.,,,,hsa00982,Interaction/Others
+SYN0011,SYN0012,DrugA11,DrugB12,CCN,C1=CC=CC=C1,Synthetic pharmacological description for compound 11.,Synthetic pharmacological description for compound 12.,CYP2C9,PTGS2,ABCB1,,No Interaction
+SYN0012,SYN0018,DrugA12,DrugB18,CC(C)N,CS(=O)(=O)O,Synthetic pharmacological description for compound 12.,Synthetic pharmacological description for compound 18.,CYP2C9,PTGS2,SLC22A1,hsa00010,Mechanism
+SYN0013,SYN0025,DrugA13,DrugB25,CCN(CC)CC,CC(C)N,Synthetic pharmacological description for compound 13.,Synthetic pharmacological description for compound 25.,CYP1A2,EGFR,ABCB1,,Effect
+SYN0014,SYN0032,DrugA14,DrugB32,CCN,CCN,Synthetic pharmacological description for compound 14.,Synthetic pharmacological description for compound 32.,CYP3A4,HMGCR,,hsa00982,Advice
+SYN0015,SYN0039,DrugA15,DrugB39,CC(C)N,CC(=O)O,Synthetic pharmacological description for compound 15.,Synthetic pharmacological description for compound 39.,,HMGCR,SLCO1B1,hsa00982,Interaction/Others
+SYN0016,SYN0046,DrugA16,DrugB46,CCN(CC)CC,CC(C)N,Synthetic pharmacological description for compound 16.,Synthetic pharmacological description for compound 46.,CYP2C9,HMGCR,SLCO1B1,hsa00010,No Interaction
+SYN0017,SYN0053,DrugA17,DrugB53,CC(C)N,CCN,Synthetic pharmacological description for compound 17.,Synthetic pharmacological description for compound 53.,,,ABCB1,hsa00230,Mechanism
+SYN0018,SYN0060,DrugA18,DrugB60,CS(=O)(=O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 18.,Synthetic pharmacological description for compound 60.,CYP3A4,EGFR,SLCO1B1,hsa00982,Effect
+SYN0019,SYN0007,DrugA19,DrugB7,C(C(CO)O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 19.,Synthetic pharmacological description for compound 7.,CYP2C9,,SLC22A1,hsa00010,Advice
+SYN0020,SYN0014,DrugA20,DrugB14,CCO,CC(=O)O,Synthetic pharmacological description for compound 20.,Synthetic pharmacological description for compound 14.,CYP1A2,EGFR,SLCO1B1,hsa00010,Interaction/Others
+SYN0021,SYN0022,DrugA21,DrugB22,CCO,CC(=O)O,Synthetic pharmacological description for compound 21.,Synthetic pharmacological description for compound 22.,CYP2D6,,,hsa00982,No Interaction
+SYN0022,SYN0028,DrugA22,DrugB28,CC(=O)O,CCO,Synthetic pharmacological description for compound 22.,Synthetic pharmacological description for compound 28.,CYP3A4,,ABCB1,,Mechanism
+SYN0023,SYN0035,DrugA23,DrugB35,CCN(CC)CC,CS(=O)(=O)O,Synthetic pharmacological description for compound 23.,Synthetic pharmacological description for compound 35.,CYP1A2,ACE,SLCO1B1,hsa00010,Effect
+SYN0024,SYN0042,DrugA24,DrugB42,CC(C)N,CCN,Synthetic pharmacological description for compound 24.,Synthetic pharmacological description for compound 42.,CYP3A4,ACE,ABCB1,hsa00982,Advice
+SYN0025,SYN0049,DrugA25,DrugB49,CCN,C(C(CO)O)O,Synthetic pharmacological description for compound 25.,Synthetic pharmacological description for compound 49.,CYP2C9,PTGS2,,,Interaction/Others
+SYN0026,SYN0056,DrugA26,DrugB56,CCN(CC)CC,C(C(CO)O)O,Synthetic pharmacological description for compound 26.,Synthetic pharmacological description for compound 56.,CYP2D6,,SLC22A1,hsa00010,No Interaction
+SYN0027,SYN0003,DrugA27,DrugB3,CCN(CC)CC,CCN,Synthetic pharmacological description for compound 27.,Synthetic pharmacological description for compound 3.,CYP1A2,,,hsa00010,Mechanism
+SYN0028,SYN0010,DrugA28,DrugB10,CCO,C1=CC=CC=C1,Synthetic pharmacological description for compound 28.,Synthetic pharmacological description for compound 10.,CYP2C9,,SLC22A1,hsa00982,Effect
+SYN0029,SYN0017,DrugA29,DrugB17,C1=CC=CC=C1,C(C(CO)O)O,Synthetic pharmacological description for compound 29.,Synthetic pharmacological description for compound 17.,CYP2D6,ACE,SLCO1B1,hsa00010,Advice
+SYN0030,SYN0024,DrugA30,DrugB24,CC(C)N,CCN,Synthetic pharmacological description for compound 30.,Synthetic pharmacological description for compound 24.,CYP3A4,PTGS2,,hsa00230,Interaction/Others
+SYN0031,SYN0032,DrugA31,DrugB32,CC(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 31.,Synthetic pharmacological description for compound 32.,,ACE,SLCO1B1,hsa00982,No Interaction
+SYN0032,SYN0038,DrugA32,DrugB38,CCN(CC)CC,CCO,Synthetic pharmacological description for compound 32.,Synthetic pharmacological description for compound 38.,CYP2C9,HMGCR,,hsa00982,Mechanism
+SYN0033,SYN0045,DrugA33,DrugB45,CC(C)N,CCN(CC)CC,Synthetic pharmacological description for compound 33.,Synthetic pharmacological description for compound 45.,,PTGS2,,hsa00010,Effect
+SYN0034,SYN0052,DrugA34,DrugB52,CCN,CCN(CC)CC,Synthetic pharmacological description for compound 34.,Synthetic pharmacological description for compound 52.,CYP3A4,EGFR,ABCB1,,Advice
+SYN0035,SYN0059,DrugA35,DrugB59,CC(C)N,CCN,Synthetic pharmacological description for compound 35.,Synthetic pharmacological description for compound 59.,CYP2C9,HMGCR,ABCB1,,Interaction/Others
+SYN0036,SYN0006,DrugA36,DrugB6,CCN(CC)CC,CCN,Synthetic pharmacological description for compound 36.,Synthetic pharmacological description for compound 6.,CYP2C9,EGFR,SLCO1B1,hsa00230,No Interaction
+SYN0037,SYN0013,DrugA37,DrugB13,CC(C)N,CC(=O)O,Synthetic pharmacological description for compound 37.,Synthetic pharmacological description for compound 13.,CYP3A4,,SLC22A1,hsa00230,Mechanism
+SYN0038,SYN0020,DrugA38,DrugB20,CC(C)N,CC(C)N,Synthetic pharmacological description for compound 38.,Synthetic pharmacological description for compound 20.,CYP2D6,ACE,SLC22A1,hsa00230,Effect
+SYN0039,SYN0027,DrugA39,DrugB27,C(C(CO)O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 39.,Synthetic pharmacological description for compound 27.,CYP2D6,,ABCB1,hsa00982,Advice
+SYN0040,SYN0034,DrugA40,DrugB34,CC(=O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 40.,Synthetic pharmacological description for compound 34.,CYP2C9,,,hsa00010,Interaction/Others
+SYN0041,SYN0042,DrugA41,DrugB42,CC(C)N,CC(=O)O,Synthetic pharmacological description for compound 41.,Synthetic pharmacological description for compound 42.,CYP2C9,HMGCR,,,No Interaction
+SYN0042,SYN0048,DrugA42,DrugB48,C(C(CO)O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 42.,Synthetic pharmacological description for compound 48.,,HMGCR,SLCO1B1,hsa00982,Mechanism
+SYN0043,SYN0055,DrugA43,DrugB55,C(C(CO)O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 43.,Synthetic pharmacological description for compound 55.,CYP2C9,HMGCR,SLC22A1,hsa00010,Effect
+SYN0044,SYN0002,DrugA44,DrugB2,C(C(CO)O)O,CCN,Synthetic pharmacological description for compound 44.,Synthetic pharmacological description for compound 2.,CYP3A4,,,,Advice
+SYN0045,SYN0009,DrugA45,DrugB9,CCO,CS(=O)(=O)O,Synthetic pharmacological description for compound 45.,Synthetic pharmacological description for compound 9.,,ACE,SLCO1B1,,Interaction/Others
+SYN0046,SYN0016,DrugA46,DrugB16,CC(=O)O,CCO,Synthetic pharmacological description for compound 46.,Synthetic pharmacological description for compound 16.,CYP2C9,HMGCR,SLCO1B1,hsa00982,No Interaction
+SYN0047,SYN0023,DrugA47,DrugB23,CC(=O)O,CCO,Synthetic pharmacological description for compound 47.,Synthetic pharmacological description for compound 23.,CYP2D6,PTGS2,,hsa00230,Mechanism
+SYN0048,SYN0030,DrugA48,DrugB30,CC(C)N,CC(C)N,Synthetic pharmacological description for compound 48.,Synthetic pharmacological description for compound 30.,CYP1A2,PTGS2,,hsa00010,Effect
+SYN0049,SYN0037,DrugA49,DrugB37,CCO,CC(C)N,Synthetic pharmacological description for compound 49.,Synthetic pharmacological description for compound 37.,CYP3A4,EGFR,SLC22A1,,Advice
+SYN0050,SYN0044,DrugA50,DrugB44,C(C(CO)O)O,C(C(CO)O)O,Synthetic pharmacological description for compound 50.,Synthetic pharmacological description for compound 44.,,ACE,SLCO1B1,hsa00982,Interaction/Others
+SYN0051,SYN0052,DrugA51,DrugB52,CC(=O)O,CC(C)N,Synthetic pharmacological description for compound 51.,Synthetic pharmacological description for compound 52.,CYP1A2,PTGS2,ABCB1,hsa00982,No Interaction
+SYN0052,SYN0058,DrugA52,DrugB58,C(C(CO)O)O,CCN(CC)CC,Synthetic pharmacological description for compound 52.,Synthetic pharmacological description for compound 58.,CYP1A2,ACE,SLC22A1,,Mechanism
+SYN0053,SYN0005,DrugA53,DrugB5,CC(C)N,CCO,Synthetic pharmacological description for compound 53.,Synthetic pharmacological description for compound 5.,CYP1A2,EGFR,ABCB1,hsa00230,Effect
+SYN0054,SYN0012,DrugA54,DrugB12,CC(C)N,CS(=O)(=O)O,Synthetic pharmacological description for compound 54.,Synthetic pharmacological description for compound 12.,CYP2D6,ACE,ABCB1,hsa00230,Advice
+SYN0055,SYN0019,DrugA55,DrugB19,CCN,C(C(CO)O)O,Synthetic pharmacological description for compound 55.,Synthetic pharmacological description for compound 19.,CYP3A4,,SLC22A1,hsa00010,Interaction/Others
+SYN0056,SYN0026,DrugA56,DrugB26,CC(=O)O,CCN(CC)CC,Synthetic pharmacological description for compound 56.,Synthetic pharmacological description for compound 26.,CYP2D6,ACE,ABCB1,hsa00230,No Interaction
+SYN0057,SYN0033,DrugA57,DrugB33,CS(=O)(=O)O,CCO,Synthetic pharmacological description for compound 57.,Synthetic pharmacological description for compound 33.,CYP2C9,EGFR,ABCB1,,Mechanism
+SYN0058,SYN0040,DrugA58,DrugB40,C(C(CO)O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 58.,Synthetic pharmacological description for compound 40.,CYP2D6,,ABCB1,hsa00010,Effect
+SYN0059,SYN0047,DrugA59,DrugB47,CS(=O)(=O)O,C1=CC=CC=C1,Synthetic pharmacological description for compound 59.,Synthetic pharmacological description for compound 47.,CYP1A2,,,,Advice
+SYN0060,SYN0054,DrugA60,DrugB54,C(C(CO)O)O,CCN(CC)CC,Synthetic pharmacological description for compound 60.,Synthetic pharmacological description for compound 54.,,,,hsa00230,Interaction/Others
+SYN0001,SYN0002,DrugA1,DrugB2,C1=CC=CC=C1,CC(=O)O,Synthetic pharmacological description for compound 1.,Synthetic pharmacological description for compound 2.,CYP1A2,HMGCR,,hsa00010,No Interaction
+SYN0002,SYN0008,DrugA2,DrugB8,CCN,CCN,Synthetic pharmacological description for compound 2.,Synthetic pharmacological description for compound 8.,CYP1A2,HMGCR,ABCB1,hsa00010,Mechanism
+SYN0003,SYN0015,DrugA3,DrugB15,CS(=O)(=O)O,CC(=O)O,Synthetic pharmacological description for compound 3.,Synthetic pharmacological description for compound 15.,CYP2C9,HMGCR,ABCB1,,Effect
+SYN0004,SYN0022,DrugA4,DrugB22,CC(C)N,CCO,Synthetic pharmacological description for compound 4.,Synthetic pharmacological description for compound 22.,CYP2C9,HMGCR,,hsa00010,Advice
+SYN0005,SYN0029,DrugA5,DrugB29,C1=CC=CC=C1,CCN(CC)CC,Synthetic pharmacological description for compound 5.,Synthetic pharmacological description for compound 29.,CYP3A4,EGFR,ABCB1,hsa00982,Interaction/Others
+SYN0006,SYN0036,DrugA6,DrugB36,CC(C)N,CCN,Synthetic pharmacological description for compound 6.,Synthetic pharmacological description for compound 36.,CYP1A2,ACE,ABCB1,hsa00982,No Interaction
+SYN0007,SYN0043,DrugA7,DrugB43,C(C(CO)O)O,CS(=O)(=O)O,Synthetic pharmacological description for compound 7.,Synthetic pharmacological description for compound 43.,CYP2D6,PTGS2,,hsa00982,Mechanism
+SYN0008,SYN0050,DrugA8,DrugB50,CCN,CCO,Synthetic pharmacological description for compound 8.,Synthetic pharmacological description for compound 50.,CYP1A2,ACE,ABCB1,,Effect
+SYN0009,SYN0057,DrugA9,DrugB57,CCN,C(C(CO)O)O,Synthetic pharmacological description for compound 9.,Synthetic pharmacological description for compound 57.,CYP2D6,EGFR,SLC22A1,hsa00982,Advice
+SYN0010,SYN0004,DrugA10,DrugB4,C1=CC=CC=C1,CCN(CC)CC,Synthetic pharmacological description for compound 10.,Synthetic pharmacological description for compound 4.,,PTGS2,SLC22A1,hsa00982,Interaction/Others
