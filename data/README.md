@@ -1,13 +1,20 @@
-# Data
+## Data
+This project uses the **DrugBank** database:  
+https://go.drugbank.com
 
-## Synthetic Sample Dataset
+Because of DrugBank license restrictions, raw data files are **not** included in this repository.
 
-`mmt_ddi_synthetic_sample.csv` is a synthetic dataset provided for pipeline testing and demonstration purposes only.
+### Synthetic sample
+This repository includes a synthetic sample for pipeline testing only:
 
-This dataset does not contain original DrugBank data.
+`data/mmt_ddi_synthetic_sample.csv`
 
-## Real Experimental Data
+This file is **not** DrugBank data and must not be used as a biomedical benchmark.
 
-The research uses DrugBank (https://go.drugbank.com).
+### How to prepare data
+1. Create a DrugBank account and download the required release (e.g., DrugBank 5.1.x).
+2. Extract SMILES, drug descriptions, biological annotations (enzymes, targets, transporters, pathways), and interaction records.
+3. Run the preprocessing script:
 
-Raw DrugBank files are not included in this repository due to licensing restrictions.
+```bash
+python src/preprocess.py --drugbank_dir /path/to/drugbank --output_dir data/processed
